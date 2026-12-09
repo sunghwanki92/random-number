@@ -384,7 +384,14 @@ input[type=range]::-webkit-slider-thumb:hover { transform: scale(1.2); }
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 footer { margin-top: 48px; font-size: 11px; color: var(--muted); text-align: center; font-family: var(--mono); opacity: 0.4; }
 </style>
-</head>
+<style>
+.container{max-width:680px}
+ .section .panel{border-radius:18px}
+ .tabs button,.section :is(button,input:not([type=range])){min-height:44px}
+ .field-label{font-weight:750}
+ .pm-wrap button{min-width:44px}
+ #sec-rand :is(table,output),#sec-lotto :is(table,output){font-variant-numeric:tabular-nums}
+</style></head>
 <body><style id="tomki-workshop-return-style">
 body{padding-top:60px!important}
 #tomki-workshop-return{position:fixed;margin:0!important;visibility:visible!important;inset:0 0 auto;z-index:2147483000;box-sizing:border-box;width:100%;padding:6px 12px;background:#fff;border-bottom:1px solid #dce3ec;color:#203148;font:14px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
